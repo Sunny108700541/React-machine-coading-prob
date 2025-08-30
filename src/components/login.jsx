@@ -6,8 +6,17 @@ const Login=()=>{
     const [username,setusername]=useState("");
     const [password,setpassword]=useState("");
 
-    const handlesubmit=(e)=>{
+    const handlesubmit=async (e)=>{
         e.preventDefault();
+
+        const response=await fetch("http://localhost:3000/login",{
+            method:"Post",
+            headers:{
+                "Content-Type": "application/json",
+            },
+            body:JSON.stringify({username,password}),
+
+        })
         console.log(username);
         console.log(password);
         setusername("");

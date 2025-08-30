@@ -8,6 +8,8 @@ import HomePage from './components/homepage.jsx';
 import Product from './components/product.jsx';
 import Otpage from "./components/otpage.jsx";
 import Chipsinput from "./components/chipsinput.jsx";
+import Tabs from "./components/tabs.jsx";
+import Searchbar from "./components/searchbar.jsx";
 
 function App() {
   return (
@@ -21,6 +23,8 @@ function App() {
         <Link to="/product" >Products</Link>
         <Link to="/otp" >OTP</Link>
         <Link to="/chip-input" >chip-input</Link>
+        <Link to="/tabs" >tabs</Link>
+        <Link to="/search">search</Link>
       </nav>
 
       {/* Routes */}
@@ -31,6 +35,8 @@ function App() {
         <Route path="/product" element={<Product />} />
         <Route path="/otp" element={<Otpage />} />
         <Route path="/chip-input" element={<Chipsinput />} />
+        <Route path="/tabs" element={<Tabs />} />
+        <Route path="/search" element={<Searchbar />} />
       </Routes>
     </Router>
   );

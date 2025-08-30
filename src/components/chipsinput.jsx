@@ -31,12 +31,7 @@ const Chipsinput = () => {
       onKeyDown={(e)=>handlesubmit(e)}
       />
 
-      {/* <div>
-        {chips.map((chip, index) => <div>
-            {chip}
-            <button onClick={()=>{handleremove(index)}}>x</button>
-        </div>)}
-      </div> */}
+      
 
       <div className="flex flex-wrap gap-2">
         {chips.map((chip, index) => (
